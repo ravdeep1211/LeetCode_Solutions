@@ -8,12 +8,14 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## Stack
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0739-daily-temperatures) |
 | [1128-remove-all-adjacent-duplicates-in-string](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/1128-remove-all-adjacent-duplicates-in-string) |
 ## Array
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0011-container-with-most-water) |
+| [0682-baseball-game](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0739-daily-temperatures) |
 ## Two Pointers
 |  |
@@ -27,4 +29,8 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0739-daily-temperatures) |
+## Simulation
+|  |
+| ------- |
+| [0682-baseball-game](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0682-baseball-game) |
 <!---LeetCode Topics End-->
