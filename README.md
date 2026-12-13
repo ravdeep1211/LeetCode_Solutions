@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | ------- |
 | [0070-climbing-stairs](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0070-climbing-stairs) |
 | [0258-add-digits](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0258-add-digits) |
+| [0326-power-of-three](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0326-power-of-three) |
 | [1236-n-th-tribonacci-number](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/1236-n-th-tribonacci-number) |
 ## Dynamic Programming
 |  |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0234-palindrome-linked-list) |
+| [0326-power-of-three](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0326-power-of-three) |
 ## Design
 |  |
 | ------- |
