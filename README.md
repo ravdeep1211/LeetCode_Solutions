@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | ------- |
 | [0125-valid-palindrome](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0344-reverse-string) |
+| [0874-backspace-string-compare](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0874-backspace-string-compare) |
 | [1128-remove-all-adjacent-duplicates-in-string](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/1128-remove-all-adjacent-duplicates-in-string) |
 ## Stack
 |  |
@@ -13,6 +14,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0234-palindrome-linked-list](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0739-daily-temperatures) |
+| [0874-backspace-string-compare](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0874-backspace-string-compare) |
 | [1128-remove-all-adjacent-duplicates-in-string](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/1128-remove-all-adjacent-duplicates-in-string) |
 ## Array
 |  |
@@ -29,6 +31,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0125-valid-palindrome](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0125-valid-palindrome) |
 | [0234-palindrome-linked-list](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0344-reverse-string) |
+| [0874-backspace-string-compare](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0874-backspace-string-compare) |
 ## Greedy
 |  |
 | ------- |
@@ -42,6 +45,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | ------- |
 | [0258-add-digits](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0258-add-digits) |
 | [0682-baseball-game](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0682-baseball-game) |
+| [0874-backspace-string-compare](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0874-backspace-string-compare) |
 ## Binary Search
 |  |
 | ------- |
