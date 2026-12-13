@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0344-reverse-string) |
 | [1128-remove-all-adjacent-duplicates-in-string](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/1128-remove-all-adjacent-duplicates-in-string) |
 ## Stack
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0011-container-with-most-water) |
+| [0125-valid-palindrome](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0344-reverse-string) |
 ## Greedy
 |  |
