@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## Stack
 |  |
 | ------- |
+| [0234-palindrome-linked-list](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0739-daily-temperatures) |
 | [1128-remove-all-adjacent-duplicates-in-string](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/1128-remove-all-adjacent-duplicates-in-string) |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | ------- |
 | [0011-container-with-most-water](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0011-container-with-most-water) |
 | [0125-valid-palindrome](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0125-valid-palindrome) |
+| [0234-palindrome-linked-list](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0344-reverse-string) |
 ## Greedy
 |  |
@@ -57,4 +59,12 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | ------- |
 | [0070-climbing-stairs](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0070-climbing-stairs) |
 | [1236-n-th-tribonacci-number](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/1236-n-th-tribonacci-number) |
+## Linked List
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0234-palindrome-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
