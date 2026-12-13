@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0258-add-digits) |
 | [0682-baseball-game](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0682-baseball-game) |
 ## Binary Search
 |  |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0070-climbing-stairs) |
+| [0258-add-digits](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0258-add-digits) |
 | [1236-n-th-tribonacci-number](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/1236-n-th-tribonacci-number) |
 ## Dynamic Programming
 |  |
@@ -81,4 +83,8 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0442-find-all-duplicates-in-an-array](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
