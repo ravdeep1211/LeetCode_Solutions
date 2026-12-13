@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | ------- |
 | [0011-container-with-most-water](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0011-container-with-most-water) |
 | [0035-search-insert-position](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0035-search-insert-position) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0682-baseball-game](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0739-daily-temperatures) |
 ## Two Pointers
@@ -72,4 +73,12 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0838-design-linked-list](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0838-design-linked-list) |
+## Hash Table
+|  |
+| ------- |
+| [0442-find-all-duplicates-in-an-array](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
+## Sorting
+|  |
+| ------- |
+| [0442-find-all-duplicates-in-an-array](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 <!---LeetCode Topics End-->
