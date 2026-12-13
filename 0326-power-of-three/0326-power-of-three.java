@@ -6,6 +6,6 @@ class Solution {
             return isPowerOfThree(n);
         }
         return n==1;
-    }
         
+    }
 }
