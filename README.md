@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0011-container-with-most-water) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0125-valid-palindrome](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0125-valid-palindrome) |
 | [0234-palindrome-linked-list](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0344-reverse-string) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0234-palindrome-linked-list](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0237-delete-node-in-a-linked-list) |
 | [0838-design-linked-list](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0838-design-linked-list) |
