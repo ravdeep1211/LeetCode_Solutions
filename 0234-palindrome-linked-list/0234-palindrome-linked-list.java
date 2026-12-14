@@ -10,16 +10,17 @@
  */
 class Solution {
     public boolean isPalindrome(ListNode head) {
-        List<Integer> l = new ArrayList<>();
+        List<Integer> li= new ArrayList<>();
         ListNode tmp = head;
-        while(tmp != null){
-            l.add(tmp.val);
-            tmp = tmp.next;
+        while(tmp !=null){
+            li.add(tmp.val);
+            tmp=tmp.next;
         }
-        int i=0,j=l.size()-1;
-        while(i<j){
-            if(l.get(i)!=l.get(j))return false;
-            i++;j--;
+        int l=0,r=li.size()-1;
+        while(l<r){
+            if(li.get(l)!=li.get(r))return false;
+                l++;
+                r--;
         }
         return true;
     }
