@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0344-reverse-string) |
 | [0874-backspace-string-compare](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0874-backspace-string-compare) |
@@ -11,6 +12,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0739-daily-temperatures) |
@@ -93,4 +95,8 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0258-add-digits) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/ravdeep1211/LeetCode_Solutions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
